@@ -13,3 +13,5 @@
 - 2026-11-29 00:51 WIB — No zero days.
 - 2026-11-29 16:37 WIB — Tiny improvements compound.
 - 2026-11-29 17:54 WIB — Small steps, every day.
+- 2026-11-30: If a function needs a comment to explain WHAT it does, rewrite the function. Comments are for WHY.
+- 2026-11-30 01:23 WIB — Build in public.
