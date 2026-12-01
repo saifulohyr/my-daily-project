@@ -17,3 +17,5 @@
 - 2026-11-30 01:23 WIB — Build in public.
 - 2026-11-30 17:45 WIB — Small steps, every day.
 - 2026-11-30 19:09 WIB — Consistency beats intensity.
+- 2026-12-02: The fastest code is the code that never runs. Delete before you optimize.
+- 2026-12-02 01:16 WIB — Build in public.
