@@ -30,3 +30,5 @@
 - 2026-12-05: Keep functions small enough to hold in your head. If you can't, split it.
 - 2026-12-05 16:56 WIB — Tiny improvements compound.
 - 2026-12-05 18:05 WIB — Ship something, even if it's small.
+- 2026-12-06: Read other people's code. Most of what you learn as a dev comes from reading, not writing.
+- 2026-12-06 01:32 WIB — Build in public.
