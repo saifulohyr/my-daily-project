@@ -29,3 +29,4 @@
 - 2026-12-04 20:44 WIB — Done beats perfect.
 - 2026-12-05: Keep functions small enough to hold in your head. If you can't, split it.
 - 2026-12-05 16:56 WIB — Tiny improvements compound.
+- 2026-12-05 18:05 WIB — Ship something, even if it's small.
