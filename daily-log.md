@@ -27,3 +27,5 @@
 - 2026-12-04 09:39 WIB — Consistency beats intensity.
 - 2026-12-04 10:31 WIB — Done beats perfect.
 - 2026-12-04 20:44 WIB — Done beats perfect.
+- 2026-12-05: Keep functions small enough to hold in your head. If you can't, split it.
+- 2026-12-05 16:56 WIB — Tiny improvements compound.
