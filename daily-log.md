@@ -32,3 +32,4 @@
 - 2026-12-05 18:05 WIB — Ship something, even if it's small.
 - 2026-12-06: Read other people's code. Most of what you learn as a dev comes from reading, not writing.
 - 2026-12-06 01:32 WIB — Build in public.
+- 2026-12-06 16:37 WIB — Tiny improvements compound.
