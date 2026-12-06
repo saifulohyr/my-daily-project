@@ -34,3 +34,5 @@
 - 2026-12-06 01:32 WIB — Build in public.
 - 2026-12-06 16:37 WIB — Tiny improvements compound.
 - 2026-12-06 17:46 WIB — Small steps, every day.
+- 2026-12-07: Don't repeat yourself, but don't abstract too early either. Three copies is the signal to extract.
+- 2026-12-07 01:22 WIB — Build in public.
