@@ -37,3 +37,4 @@
 - 2026-12-07: Don't repeat yourself, but don't abstract too early either. Three copies is the signal to extract.
 - 2026-12-07 01:22 WIB — Build in public.
 - 2026-12-07 17:42 WIB — Small steps, every day.
+- 2026-12-07 18:58 WIB — Ship something, even if it's small.
