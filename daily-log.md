@@ -41,3 +41,4 @@
 - 2026-12-08: The best debugging tool is a rubber duck. Explain the bug out loud and the fix often appears.
 - 2026-12-08 11:11 WIB — Small steps, every day.
 - 2026-12-08 11:13 WIB — Ship something, even if it's small.
+- 2026-12-08 11:15 WIB — Consistency beats intensity.
