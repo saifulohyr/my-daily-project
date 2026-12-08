@@ -1,11 +1,29 @@
 name: Daily streak
 
+# v2 — 2026-11-30. Perbaikan atas v1 yang cuma menghasilkan 2-3 commit/hari
+# padahal dideklarasi 10 run/hari (27 Nov: 4, 28 Nov: 2, 29 Nov: 3).
+#
+# Penyebab (terverifikasi dari halaman Actions repo, dicek 30 Nov 06:35 WIB):
+# run terjadwal yang kebentuk cuma 2-3/hari, semuanya sukses — run yang hilang
+# tidak meninggalkan jejak sama sekali. Ini perilaku dokumentasi GitHub:
+# event `schedule` itu best-effort, bisa telat dan bisa di-drop saat load tinggi,
+# dan load paling tinggi itu di awal jam (menit 0) — persis tempat semua slot v1.
+#
+# Dua perbaikan di file ini:
+# 1. Slot pindah dari menit 0/30 ke menit 7 dan 37 (di luar jam sibuk).
+#    09:07, 09:37, 10:07, 11:07, ..., 17:07 WIB = 10 run/hari.
+# 2. Tiap run mengejar ketertinggalan (catch-up): dihitung berapa commit
+#    "daily log" hari ini yang sudah ada, dan berapa yang seharusnya sudah
+#    ada di jam ini; run menambahkan commit yang kurang sampai target jam itu.
+#    Jadi walau GitHub cuma menjalankan 3 run sehari, run terakhir yang
+#    masuk tetap melengkapi jadi 10 commit hari itu. Run yang telat sampai
+#    lewat tengah malam tidak bikin commit nyasar (target jam 01:xx = 0).
+
 on:
   schedule:
-    # 10 runs/day within 09:00-17:00 WIB (UTC+7):
-    # hourly 02:00-10:00 UTC (09:00-17:00 WIB) + 02:30 UTC (09:30 WIB)
-    - cron: "0 2-10 * * *"
-    - cron: "30 2 * * *"
+    # 10 run/hari 09:00-17:00 WIB (02:00-10:00 UTC), menit 7 dan 37
+    - cron: "7 2-10 * * *"
+    - cron: "37 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,21 +34,49 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Append to daily log
+        with:
+          fetch-depth: 0 # perlu riwayat commit untuk menghitung commit hari ini
+
+      - name: Append daily note + catch up missing commits
         run: |
           TODAY=$(TZ=Asia/Jakarta date '+%Y-%m-%d')
           NOW=$(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M WIB')
+          HOUR_WIB=$(TZ=Asia/Jakarta date '+%H')
+          MIN_WIB=$(TZ=Asia/Jakarta date '+%M')
+          NOW_MIN=$((10#$HOUR_WIB * 60 + 10#$MIN_WIB))
+
+          git config user.name "saifulohyr"
+          git config user.email "135521570+saifulohyr@users.noreply.github.com"
+
           if [ ! -f daily-log.md ]; then
             printf '# Daily log\n\n' > daily-log.md
           fi
-          # Append today's daily note once (from daily-notes.md)
+
+          # Catatan harian Muse (dari daily-notes.md) ditempel sekali sehari,
+          # commit terpisah supaya tidak menggelembungkan hitungan daily log.
+          NOTE_COMMITTED=0
           if [ -f daily-notes.md ]; then
             NOTE=$(grep "^$TODAY:" daily-notes.md || true)
             if [ -n "$NOTE" ] && ! grep -q "$TODAY:" daily-log.md; then
               echo "- $NOTE" >> daily-log.md
+              git add daily-log.md
+              git diff --cached --quiet || git commit -m "daily note $TODAY"
+              git pull --rebase --autostash || true
+              git push || (git pull --rebase && git push)
+              NOTE_COMMITTED=1
             fi
           fi
-          # Heartbeat line for this run
+
+          # Slot hari ini (menit sejak 00:00 WIB):
+          # 09:07, 09:37, 10:07, 11:07, 12:07, 13:07, 14:07, 15:07, 16:07, 17:07
+          SLOTS="547 577 607 667 727 787 847 907 967 1027"
+          TARGET=0
+          for S in $SLOTS; do
+            if [ "$NOW_MIN" -ge "$S" ]; then TARGET=$((TARGET + 1)); fi
+          done
+
+          COUNT=$(git log --oneline --grep="^daily log $TODAY" | wc -l)
+
           NOTES=(
             "Small steps, every day."
             "Ship something, even if it's small."
@@ -43,13 +89,14 @@ jobs:
             "Build in public."
             "Tiny improvements compound."
           )
-          HOUR=$(date -u +%H)
-          IDX=$((10#$HOUR % 10))
-          echo "- $NOW — ${NOTES[$IDX]}" >> daily-log.md
-      - name: Commit and push
-        run: |
-          git config user.name "saifulohyr"
-          git config user.email "135521570+saifulohyr@users.noreply.github.com"
-          git add daily-log.md
-          git diff --cached --quiet || git commit -m "daily log $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
-          git push
+
+          # Kejar ketertinggalan: tiap commit yang kurang = 1 commit sendiri,
+          # supaya hitungan harian tetap 1 commit per run yang seharusnya.
+          while [ "$COUNT" -lt "$TARGET" ]; do
+            IDX=$((COUNT % 10))
+            echo "- $NOW — ${NOTES[$IDX]}" >> daily-log.md
+            git add daily-log.md
+            git commit -m "daily log $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
+            git push || (git pull --rebase && git push)
+            COUNT=$((COUNT + 1))
+          done
