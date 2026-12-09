@@ -51,3 +51,4 @@
 - 2026-12-08 19:33 WIB — Consistency beats intensity.
 - 2026-12-09: Ship the boring solution first. Clever code is a debt you pay every time you revisit it.
 - 2026-12-09 18:09 WIB — Small steps, every day.
+- 2026-12-09 18:09 WIB — Ship something, even if it's small.
