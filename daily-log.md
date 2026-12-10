@@ -62,3 +62,4 @@
 - 2026-12-09 18:09 WIB — Tiny improvements compound.
 - 2026-12-10: Learn the keyboard shortcuts of your editor. The minutes compound into hours.
 - 2026-12-10 17:29 WIB — Small steps, every day.
+- 2026-12-10 17:29 WIB — Ship something, even if it's small.
