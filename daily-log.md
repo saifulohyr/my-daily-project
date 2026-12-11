@@ -72,3 +72,4 @@
 - 2026-12-10 17:29 WIB — Build in public.
 - 2026-12-10 17:29 WIB — Tiny improvements compound.
 - 2026-12-11: A bug you can't explain is a bug that will return. Understand the root cause, not just the symptom.
+- 2026-12-11 09:08 WIB — Small steps, every day.
