@@ -84,3 +84,4 @@
 - 2026-12-11 17:07 WIB — Tiny improvements compound.
 - 2026-12-12: Write the README before the code. If you can't explain it simply, you don't understand it yet.
 - 2026-12-12 09:07 WIB — Small steps, every day.
+- 2026-12-12 10:07 WIB — Ship something, even if it's small.
