@@ -83,3 +83,4 @@
 - 2026-12-11 16:07 WIB — Build in public.
 - 2026-12-11 17:07 WIB — Tiny improvements compound.
 - 2026-12-12: Write the README before the code. If you can't explain it simply, you don't understand it yet.
+- 2026-12-12 09:07 WIB — Small steps, every day.
