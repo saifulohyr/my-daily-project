@@ -107,3 +107,4 @@
 - 2026-12-14: Code review is not about catching mistakes — it's about sharing context. Be kind, be specific.
 - 2026-12-14 09:07 WIB — Small steps, every day.
 - 2026-12-14 10:08 WIB — Ship something, even if it's small.
+- 2026-12-14 10:08 WIB — Consistency beats intensity.
