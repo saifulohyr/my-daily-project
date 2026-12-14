@@ -115,3 +115,4 @@
 - 2026-12-14 15:08 WIB — No zero days.
 - 2026-12-14 16:08 WIB — Build in public.
 - 2026-12-14 17:08 WIB — Tiny improvements compound.
+- 2026-12-15: The hardest part of a feature is not building it, it's deciding what NOT to build.
