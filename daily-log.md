@@ -104,3 +104,4 @@
 - 2026-12-13 15:08 WIB — No zero days.
 - 2026-12-13 16:07 WIB — Build in public.
 - 2026-12-13 17:08 WIB — Tiny improvements compound.
+- 2026-12-14: Code review is not about catching mistakes — it's about sharing context. Be kind, be specific.
