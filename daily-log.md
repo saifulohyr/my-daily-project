@@ -126,3 +126,4 @@
 - 2026-12-15 15:08 WIB — No zero days.
 - 2026-12-15 16:08 WIB — Build in public.
 - 2026-12-15 17:08 WIB — Tiny improvements compound.
+- 2026-12-16: Use the terminal. GUIs hide what the machine is actually doing; the terminal shows it.
