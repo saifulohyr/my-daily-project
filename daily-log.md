@@ -129,3 +129,4 @@
 - 2026-12-16: Use the terminal. GUIs hide what the machine is actually doing; the terminal shows it.
 - 2026-12-16 09:08 WIB — Small steps, every day.
 - 2026-12-16 10:07 WIB — Ship something, even if it's small.
+- 2026-12-16 10:07 WIB — Consistency beats intensity.
