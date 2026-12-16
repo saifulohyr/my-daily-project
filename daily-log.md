@@ -127,3 +127,4 @@
 - 2026-12-15 16:08 WIB — Build in public.
 - 2026-12-15 17:08 WIB — Tiny improvements compound.
 - 2026-12-16: Use the terminal. GUIs hide what the machine is actually doing; the terminal shows it.
+- 2026-12-16 09:08 WIB — Small steps, every day.
