@@ -139,3 +139,4 @@
 - 2026-12-16 17:07 WIB — Tiny improvements compound.
 - 2026-12-17: A slow query is usually a missing index, not a slow database. Check EXPLAIN before blaming the server.
 - 2026-12-17 09:07 WIB — Small steps, every day.
+- 2026-12-17 10:08 WIB — Ship something, even if it's small.
