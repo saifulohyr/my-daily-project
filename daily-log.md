@@ -148,3 +148,4 @@
 - 2026-12-17 15:08 WIB — No zero days.
 - 2026-12-17 16:07 WIB — Build in public.
 - 2026-12-17 17:08 WIB — Tiny improvements compound.
+- 2026-12-18: Commit messages are documentation. Write them for the person who will bisect this in six months.
