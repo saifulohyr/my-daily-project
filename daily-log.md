@@ -170,3 +170,4 @@
 - 2026-12-19 15:08 WIB — No zero days.
 - 2026-12-19 16:08 WIB — Build in public.
 - 2026-12-19 17:08 WIB — Tiny improvements compound.
+- 2026-12-20: Don't build for scale you don't have. One user, then ten, then a thousand — in that order.
