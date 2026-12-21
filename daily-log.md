@@ -183,3 +183,4 @@
 - 2026-12-20 17:07 WIB — Tiny improvements compound.
 - 2026-12-21: Learn one new thing about your stack every day. Compound knowledge beats weekend cramming.
 - 2026-12-21 09:08 WIB — Small steps, every day.
+- 2026-12-21 10:08 WIB — Ship something, even if it's small.
