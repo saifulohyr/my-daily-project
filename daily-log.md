@@ -193,3 +193,4 @@
 - 2026-12-21 16:08 WIB — Build in public.
 - 2026-12-21 17:08 WIB — Tiny improvements compound.
 - 2026-12-22: If it works on your machine but not on the server, the difference IS the bug. Compare environments.
+- 2026-12-22 09:08 WIB — Small steps, every day.
