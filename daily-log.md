@@ -225,3 +225,4 @@
 - 2026-12-24 15:07 WIB — No zero days.
 - 2026-12-24 16:07 WIB — Build in public.
 - 2026-12-24 17:07 WIB — Tiny improvements compound.
+- 2026-12-25: Rest is part of the work. A tired dev writes bugs; a rested dev writes features.
