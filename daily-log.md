@@ -228,3 +228,4 @@
 - 2026-12-25: Rest is part of the work. A tired dev writes bugs; a rested dev writes features.
 - 2026-12-25 09:07 WIB — Small steps, every day.
 - 2026-12-25 10:07 WIB — Ship something, even if it's small.
+- 2026-12-25 10:07 WIB — Consistency beats intensity.
