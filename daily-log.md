@@ -240,3 +240,4 @@
 - 2026-12-26 09:07 WIB — Small steps, every day.
 - 2026-12-26 10:08 WIB — Ship something, even if it's small.
 - 2026-12-26 10:08 WIB — Consistency beats intensity.
+- 2026-12-26 11:07 WIB — Done beats perfect.
