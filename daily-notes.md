@@ -32,3 +32,33 @@ One note per day. The workflow appends today's note to daily-log.md once, then a
 2026-12-24: Automate the boring parts. If you do it twice, script it; if you do it ten times, you already should have.
 2026-12-25: Rest is part of the work. A tired dev writes bugs; a rested dev writes features.
 2026-12-26: The streak isn't about the green squares. It's about proving to yourself that you show up.
+2026-12-27: Cache invalidation is easy to say and hard to time. Know exactly when your data goes stale.
+2026-12-28: An index you never check is a guess. Read the query plan before adding another one.
+2026-12-29: Logs are a user interface for future you. Write them like someone will read them at 3am.
+2026-12-30: The cheapest performance fix is usually deleting work, not doing it faster.
+2026-12-31: End the year by removing one thing: dead code, a stale branch, or a dependency nobody uses.
+2027-01-01: New year, same rule: small steps daily beat one heroic rewrite.
+2027-01-02: Validate input at the edge, trust it nowhere else. Every boundary is a contract.
+2027-01-03: If a deploy scares you, the fix is a smaller deploy, not more courage.
+2027-01-04: Idempotency is kindness to your future self: retries should never double the damage.
+2027-01-05: Measure before you optimize. Intuition points, profiling decides.
+2027-01-06: A timeout without a retry policy is half a decision. Write down both.
+2027-01-07: Secrets belong in a vault, never in code, chat, or a screenshot.
+2027-01-08: The best migration is the one you can roll back. Plan the way back before going forward.
+2027-01-09: Name your branches like headlines. Future you scans, not reads.
+2027-01-10: Every alert should be actionable. If nobody can act on it, it is just noise with a siren.
+2027-01-11: Prefer boring technology for the parts that must not fail at midnight.
+2027-01-12: A failing test you ignore today becomes a mystery you debug next month.
+2027-01-13: Document the decision, not just the code. Code shows what, notes remember why.
+2027-01-14: Rate limits are a feature, not an insult. Design for them before they design for you.
+2027-01-15: Ship behind a flag when you are unsure. Reversing a flag beats reverting a release.
+2027-01-16: Clean data beats clever code. Fix the source before patching every consumer.
+2027-01-17: Your API is a promise. Version it like other people depend on it, because they will.
+2027-01-18: Disk full is a when, not an if. Rotate logs and watch the trend, not the threshold.
+2027-01-19: One source of truth, or endless sync bugs. Pick where the fact lives.
+2027-01-20: Test the restore, not just the backup. An untested backup is a hope with a filename.
+2027-01-21: Accessibility is not polish. Keyboard and contrast are part of done.
+2027-01-22: When two systems disagree, believe the one closer to the user and go investigate.
+2027-01-23: Refactor in the direction of the next feature, not toward abstract perfection.
+2027-01-24: A clear error message saves more time than a clever stack trace.
+2027-01-25: Thirty more days done. Consistency is a skill, and it compounds like interest.
