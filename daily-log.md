@@ -250,3 +250,4 @@
 - 2026-12-27: Cache invalidation is easy to say and hard to time. Know exactly when your data goes stale.
 - 2026-12-27 09:08 WIB — Small steps, every day.
 - 2026-12-27 10:07 WIB — Ship something, even if it's small.
+- 2026-12-27 10:07 WIB — Consistency beats intensity.
