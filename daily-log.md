@@ -247,3 +247,4 @@
 - 2026-12-26 15:08 WIB — No zero days.
 - 2026-12-26 16:08 WIB — Build in public.
 - 2026-12-26 17:07 WIB — Tiny improvements compound.
+- 2026-12-27: Cache invalidation is easy to say and hard to time. Know exactly when your data goes stale.
