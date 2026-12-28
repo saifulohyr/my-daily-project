@@ -259,3 +259,4 @@
 - 2026-12-27 16:07 WIB — Build in public.
 - 2026-12-27 17:07 WIB — Tiny improvements compound.
 - 2026-12-28: An index you never check is a guess. Read the query plan before adding another one.
+- 2026-12-28 09:07 WIB — Small steps, every day.
