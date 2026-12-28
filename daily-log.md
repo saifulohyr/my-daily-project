@@ -258,3 +258,4 @@
 - 2026-12-27 15:08 WIB — No zero days.
 - 2026-12-27 16:07 WIB — Build in public.
 - 2026-12-27 17:07 WIB — Tiny improvements compound.
+- 2026-12-28: An index you never check is a guess. Read the query plan before adding another one.
