@@ -260,3 +260,4 @@
 - 2026-12-27 17:07 WIB — Tiny improvements compound.
 - 2026-12-28: An index you never check is a guess. Read the query plan before adding another one.
 - 2026-12-28 09:07 WIB — Small steps, every day.
+- 2026-12-28 10:07 WIB — Ship something, even if it's small.
