@@ -272,3 +272,4 @@
 - 2026-12-29: Logs are a user interface for future you. Write them like someone will read them at 3am.
 - 2026-12-29 09:08 WIB — Small steps, every day.
 - 2026-12-29 10:08 WIB — Ship something, even if it's small.
+- 2026-12-29 10:08 WIB — Consistency beats intensity.
