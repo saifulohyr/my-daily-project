@@ -291,3 +291,4 @@
 - 2026-12-30 15:08 WIB — No zero days.
 - 2026-12-30 16:08 WIB — Build in public.
 - 2026-12-30 17:07 WIB — Tiny improvements compound.
+- 2026-12-31: End the year by removing one thing: dead code, a stale branch, or a dependency nobody uses.
