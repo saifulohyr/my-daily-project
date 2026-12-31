@@ -294,3 +294,4 @@
 - 2026-12-31: End the year by removing one thing: dead code, a stale branch, or a dependency nobody uses.
 - 2026-12-31 09:07 WIB — Small steps, every day.
 - 2026-12-31 10:07 WIB — Ship something, even if it's small.
+- 2026-12-31 10:07 WIB — Consistency beats intensity.
