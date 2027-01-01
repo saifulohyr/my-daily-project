@@ -304,3 +304,4 @@
 - 2026-12-31 17:08 WIB — Tiny improvements compound.
 - 2027-01-01: New year, same rule: small steps daily beat one heroic rewrite.
 - 2027-01-01 09:08 WIB — Small steps, every day.
+- 2027-01-01 10:07 WIB — Ship something, even if it's small.
