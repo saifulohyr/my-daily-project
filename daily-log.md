@@ -313,3 +313,4 @@
 - 2027-01-01 15:07 WIB — No zero days.
 - 2027-01-01 16:07 WIB — Build in public.
 - 2027-01-01 17:08 WIB — Tiny improvements compound.
+- 2027-01-02: Validate input at the edge, trust it nowhere else. Every boundary is a contract.
